@@ -27,7 +27,6 @@ uv sync
 export PROGRAMBENCH_DOCKER_EXECUTABLE=podman
 ```
 
-Specifications live in `ground_truth/spec/<instance_id>/spec.md`. Reference tests, mutants, and ground-truth executables are pulled on demand from HuggingFace ([Reference Tests](https://huggingface.co/datasets/eth-sri/tsb-reference_tests), [Mutants](https://huggingface.co/datasets/eth-sri/tsb-mutants), [Ground Truth](https://huggingface.co/datasets/eth-sri/tsb-reference_impl)).
 
 ### 🔑 Credentials
 
